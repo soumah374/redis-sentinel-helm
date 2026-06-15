@@ -69,6 +69,8 @@ redisSentinel:
      maxmemory-policy allkeys-lru
      maxmemory 536870912
   sentinelConfig: |
+     sentinel resolve-hostnames yes
+     sentinel announce-hostnames yes
      port 26379
      dir /data
      sentinel monitor mymaster redis-master.redis-sentinel.svc.cluster.local 6379 2
